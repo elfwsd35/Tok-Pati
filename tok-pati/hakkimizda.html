@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda | Tok Pati</title>
+  <meta name="description" content="Tok Pati; sokak hayvanlarına mama, tedavi ve barınak desteği sağlamak için bağış toplayan bir gönüllü platformudur.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <!-- Bootstrap: yalnızca navbar (menü) için kullanılıyor -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+
+  <!-- Açılış animasyonu -->
+  <div class="acilis" id="acilis" aria-hidden="true">
+    <div class="acilis-ic">
+      <img src="img/logo.png" alt="" class="acilis-logo">
+      <div class="acilis-patiler">
+        <svg viewBox="0 0 24 24"><use href="#i-pati"/></svg>
+        <svg viewBox="0 0 24 24"><use href="#i-pati"/></svg>
+        <svg viewBox="0 0 24 24"><use href="#i-pati"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- İkon seti (SVG) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-kalp" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-pati" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+    <symbol id="i-kap" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M3.5 12a8.5 7 0 0 0 17 0"/><path d="M7 12c1-3 3-4.5 5-4.5s4 1.5 5 4.5"/></symbol>
+    <symbol id="i-siringa" viewBox="0 0 24 24"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol>
+    <symbol id="i-kalkan" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-ev" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-alev" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-posta" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-konum" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-yukari" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-tik" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-asagi" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-bilgi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-hedef" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-goz" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-rapor" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-steteskop" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></symbol>
+    <symbol id="i-dongu" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-el-sikis" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+    <symbol id="i-gonder" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  </svg>
+
+  <!-- ============ NAVBAR (Bootstrap) ============ -->
+  <nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" title="Ana sayfaya dön">
+        <img src="img/logo.png" width="70" height="65" alt="Tok Pati logosu"><span class="marka-yazi"><strong>Tok Pati</strong><small>Her bağış bir kabı doldurur</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu" aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü aç">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="anaMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html#anasayfa">Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link aktif" href="hakkimizda.html" aria-current="page">Hakkımızda</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#kampanyalar">Kampanyalar</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#sahiplen">Sahiplen</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#sss">SSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#iletisim">İletişim</a></li>
+        </ul>
+        <a class="dugme dugme-ana nav-bagis" href="index.html#bagis">
+          <svg class="ikon"><use href="#i-kalp"/></svg> Bağış Yap
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="sayfa-ust">
+      <div class="sarmal">
+        <div class="yol"><a href="index.html">Ana Sayfa</a><span>/</span><span>Hakkımızda</span></div>
+        <h1>Bir mama kabıyla başlayan hikâye</h1>
+        <p>Tok Pati, sokakta yaşayan can dostlarımızın aç, susuz ve tedavisiz kalmaması için bir araya gelen gönüllülerin topluluğudur.</p>
+      </div>
+    </section>
+
+    <section class="bolum" style="padding-top:40px">
+      <div class="sarmal hikaye-izgara">
+        <div class="hikaye-gorsel">
+          <img class="hikaye-foto" src="img/hikaye.jpg" alt="Apartman bahçesinde mama kabının başındaki sokak kedileri" onerror="if(!this.dataset.p){this.dataset.p=1;this.src='img/hikaye.png'}else{this.remove()}">
+          <svg viewBox="0 0 400 340">
+            <g transform="translate(40,96) scale(1.2)" data-yuz="kedi" data-renk="#8A8A96,#E9E9EE,#6E6E7A"></g>
+            <g transform="translate(150,60) scale(1.35)" data-yuz="kopek" data-renk="#F2E1C4,#FFFFFF,#C68642,lekeli"></g>
+            <g transform="translate(270,110) scale(1.05)" data-yuz="kedi" data-renk="#2F2B2B,#3D3838,,#E8C547"></g>
+            <ellipse cx="200" cy="250" rx="165" ry="30" fill="#B94E1F"/>
+            <path d="M70 250 Q200 170 330 250 Z" fill="#9A6233"/>
+            <path d="M35 250 A165 30 0 0 0 365 250 L332 318 Q200 344 68 318 Z" fill="#F07B3F"/>
+            <path d="M35 250 A165 30 0 0 0 365 250" fill="none" stroke="#FFB07D" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="hikaye-metin">
+          <div class="ust-etiket"><svg class="ikon"><use href="#i-pati"/></svg> Hikâyemiz</div>
+          <h2>Bir apartman bahçesinden bütün şehre</h2>
+          <p>2019 kışında, İzmir'de bir apartman bahçesine bırakılan tek bir mama kabıyla başladık. Komşular her akşam sırayla kabı doldurdu; kısa sürede sokağın bütün kedileri o bahçenin müdavimi oldu.</p>
+          <p>Bugün yüzlerce gönüllü, şehrin dört bir yanındaki mama istasyonlarını dolduruyor, yaralı hayvanları veteriner kliniklerine taşıyor ve yuva arayan dostlarımızı yeni aileleriyle buluşturuyor.</p>
+          <p>Amacımız hâlâ aynı: <strong>Hiçbir kap boş kalmasın.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum kampanyalar">
+      <div class="sarmal">
+        <div class="bolum-baslik">
+          <div class="ust-etiket"><svg class="ikon"><use href="#i-kalp"/></svg> Neden varız?</div>
+          <h2>Misyonumuz ve vizyonumuz</h2>
+        </div>
+        <div class="misyon-izgara">
+          <div class="kutu">
+            <h3><span class="ikon-kutu"><svg class="ikon"><use href="#i-hedef"/></svg></span> Misyonumuz</h3>
+            <p>Sokak hayvanlarının beslenme, tedavi ve barınma ihtiyaçlarını şeffaf bir şekilde karşılamak; topladığımız her bağışın nereye harcandığını bağışçılarımızla açıkça paylaşmak.</p>
+          </div>
+          <div class="kutu">
+            <h3><span class="ikon-kutu yesil"><svg class="ikon"><use href="#i-goz"/></svg></span> Vizyonumuz</h3>
+            <p>Her mahallede düzenli bir besleme noktası olan, kısırlaştırma oranı yüksek ve sokak hayvanlarıyla barış içinde yaşayan şehirler oluşturmak.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="sarmal">
+        <div class="bolum-baslik">
+          <div class="ust-etiket"><svg class="ikon"><use href="#i-kalkan"/></svg> Değerlerimiz</div>
+          <h2>Bizi biz yapan dört ilke</h2>
+        </div>
+        <div class="deger-foto-izgara">
+          <article class="deger-foto r1">
+            <img src="img/deger-seffaflik.jpg" alt="Bağış raporunu inceleyen gönüllüler" loading="lazy" onerror="if(!this.dataset.p){this.dataset.p=1;this.src=this.src.replace('.jpg','.png')}else{this.remove()}">
+            <div class="deger-ust"><svg class="ikon"><use href="#i-rapor"/></svg></div>
+            <div class="deger-alt">
+              <h3>Şeffaflık</h3>
+              <p>Her ay gelir ve gider raporumuzu yayımlıyoruz.</p>
+            </div>
+          </article>
+          <article class="deger-foto r2">
+            <img src="img/deger-saglik.jpg" alt="Kediyi muayene eden veteriner" loading="lazy" onerror="if(!this.dataset.p){this.dataset.p=1;this.src=this.src.replace('.jpg','.png')}else{this.remove()}">
+            <div class="deger-ust"><svg class="ikon"><use href="#i-steteskop"/></svg></div>
+            <div class="deger-alt">
+              <h3>Sağlık</h3>
+              <p>Tüm dostlarımız veteriner kontrolünden geçer.</p>
+            </div>
+          </article>
+          <article class="deger-foto r3">
+            <img src="img/deger-sureklilik.jpg" alt="Her sabah mama kabını dolduran gönüllü" loading="lazy" onerror="if(!this.dataset.p){this.dataset.p=1;this.src=this.src.replace('.jpg','.png')}else{this.remove()}">
+            <div class="deger-ust"><svg class="ikon"><use href="#i-dongu"/></svg></div>
+            <div class="deger-alt">
+              <h3>Süreklilik</h3>
+              <p>Tek seferlik değil, her gün dolan kaplar için çalışıyoruz.</p>
+            </div>
+          </article>
+          <article class="deger-foto r4">
+            <img src="img/deger-dayanisma.jpg" alt="Birlikte kulübe yapan gönüllüler" loading="lazy" onerror="if(!this.dataset.p){this.dataset.p=1;this.src=this.src.replace('.jpg','.png')}else{this.remove()}">
+            <div class="deger-ust"><svg class="ikon"><use href="#i-el-sikis"/></svg></div>
+            <div class="deger-alt">
+              <h3>Dayanışma</h3>
+              <p>Mahalleli, veteriner ve gönüllü aynı masada.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" style="padding-top:0">
+      <div class="sarmal">
+        <div class="bolum-baslik">
+          <div class="ust-etiket"><svg class="ikon"><use href="#i-saat"/></svg> Yolculuğumuz</div>
+          <h2>Yıllar içinde Tok Pati</h2>
+        </div>
+        <div class="zaman">
+          <div class="zaman-adim">
+            <strong>2019</strong>
+            <h3>İlk mama kabı</h3>
+            <p>Alsancak'ta bir apartman bahçesinde ilk besleme noktası kuruldu.</p>
+          </div>
+          <div class="zaman-adim">
+            <strong>2021</strong>
+            <h3>Veteriner iş birliği</h3>
+            <p>Üç klinikle anlaşarak ücretsiz kısırlaştırma günleri başlattık.</p>
+          </div>
+          <div class="zaman-adim">
+            <strong>2023</strong>
+            <h3>40 mama istasyonu</h3>
+            <p>Belediye izniyle parklara kalıcı mama ve su istasyonları yerleştirdik.</p>
+          </div>
+          <div class="zaman-adim">
+            <strong>Bugün</strong>
+            <h3>Çevrim içi bağış</h3>
+            <p>Tok Pati ile bağışlar artık birkaç tıkla doğrudan ihtiyaca ulaşıyor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum iletisim" id="gonullu">
+      <div class="sarmal gonullu-izgara">
+        <div>
+          <div class="ust-etiket"><svg class="ikon"><use href="#i-pati"/></svg> Gönüllü Ol</div>
+          <h2 style="color:var(--krem);font-size:clamp(2rem,4vw,2.6rem)">Kaplar senin ellerinle dolsun</h2>
+          <p style="opacity:.85">Haftada birkaç saatini ayırman bile fark yaratır. Sana uygun gönüllülük alanını seç, ekibimiz seninle iletişime geçsin.</p>
+          <ul class="gonullu-liste">
+            <li><svg class="ikon" style="color:var(--sari)"><use href="#i-tik"/></svg> Hafta sonu besleme rotalarına katılmak</li>
+            <li><svg class="ikon" style="color:var(--sari)"><use href="#i-tik"/></svg> Yaralı hayvanları kliniğe taşımak</li>
+            <li><svg class="ikon" style="color:var(--sari)"><use href="#i-tik"/></svg> Geçici yuva olmak</li>
+            <li><svg class="ikon" style="color:var(--sari)"><use href="#i-tik"/></svg> Kulübe üretim atölyelerine destek vermek</li>
+          </ul>
+        </div>
+        <div class="kutu">
+          <form id="gonulluFormu" novalidate>
+            <div class="alan">
+              <label for="gAd">Ad Soyad</label>
+              <input class="girdi" type="text" id="gAd" placeholder="Adın ve soyadın">
+              <div class="hata-mesaji">Lütfen adını yaz.</div>
+            </div>
+            <div class="iki-sutun">
+              <div class="alan">
+                <label for="gTel">Telefon</label>
+                <input class="girdi" type="tel" id="gTel" placeholder="05xx xxx xx xx">
+                <div class="hata-mesaji">Geçerli bir telefon numarası gir.</div>
+              </div>
+              <div class="alan">
+                <label for="gEposta">E-posta</label>
+                <input class="girdi" type="email" id="gEposta" placeholder="ornek@mail.com">
+                <div class="hata-mesaji">Geçerli bir e-posta adresi gir.</div>
+              </div>
+            </div>
+            <div class="alan">
+              <label for="gAlan">Gönüllülük alanı</label>
+              <select class="girdi" id="gAlan">
+                <option>Besleme rotaları</option>
+                <option>Hayvan taşıma</option>
+                <option>Geçici yuva</option>
+                <option>Kulübe atölyesi</option>
+                <option>Sosyal medya ve tasarım</option>
+              </select>
+            </div>
+            <button type="submit" class="dugme dugme-ana dugme-tam"><svg class="ikon"><use href="#i-gonder"/></svg> Başvurumu Gönder</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="alt-bilgi">
+    <div class="sarmal">
+      <div class="alt-izgara">
+        <div>
+          <a class="alt-logo" href="index.html"><img src="img/logo.png" width="130" height="120" alt="Tok Pati logosu"></a>
+          <p>Sokak hayvanlarının karnını doyurmak, tedavisini sağlamak ve onları sıcak yuvalarla buluşturmak için çalışan gönüllü topluluğu.</p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="index.html#anasayfa">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="index.html#kampanyalar">Kampanyalar</a></li>
+            <li><a href="index.html#mama-noktalari">Mama Noktaları</a></li>
+            <li><a href="index.html#sahiplen">Sahiplen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Destek Ol</h4>
+          <ul>
+            <li><a href="index.html#bagis">Bağış Yap</a></li>
+            <li><a href="#gonullu">Gönüllü Ol</a></li>
+            <li><a href="index.html#sss">Sık Sorulan Sorular</a></li>
+            <li><a href="index.html#iletisim">İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>İletişim</h4>
+          <ul class="alt-iletisim">
+            <li><svg class="ikon"><use href="#i-konum"/></svg> Alsancak, Konak / İzmir</li>
+            <li><svg class="ikon"><use href="#i-tel"/></svg> 0 (232) 555 01 23</li>
+            <li><svg class="ikon"><use href="#i-posta"/></svg> merhaba@tokpati.org</li>
+            <li><svg class="ikon"><use href="#i-saat"/></svg> Hafta içi 10.00 – 18.00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="alt-cizgi">
+        <span>Tok Pati · Her bağış bir kabı doldurur.</span>
+        <a href="index.html#bagis" class="alt-bagis"><svg class="ikon"><use href="#i-kalp"/></svg> Bağış Yap</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="yukari" id="yukari" aria-label="Sayfanın başına dön"><svg class="ikon"><use href="#i-yukari"/></svg></button>
+  <div class="bildirim" id="bildirim" role="status"><svg class="ikon"><use href="#i-tik"/></svg><span></span></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>
